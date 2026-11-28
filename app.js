@@ -1,303 +1,305 @@
-// Biathlon World Cup Schedule 2025/2026
+// Biathlon World Cup Schedule 2026/2027 (källa: SVT:s sändningsschema)
 const biathlonSchedule = [
     {
-        dates: "29 november–7 december 2025",
-        location: "Östersund, Sverige",
+        dates: "26–29 november 2026",
+        location: "Kontiolax, Finland",
         events: [
-            { 
-                date: "29 november", 
+            {
+                date: "26 november",
                 races: [
-                    { name: "Stafett 4x6 km, damer", tv: "13:15-14:35, SVT1/SVT Play" },
-                    { name: "Stafett 4x7,5 km, herrar", tv: "16:55-18:15, SVT1/SVT Play" }
+                    { name: "Distans, herrar", tv: "16:00-18:00, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "30 november", 
+            {
+                date: "27 november",
                 races: [
-                    { name: "Singelmixedstafett", tv: "14:00-14:45, SVT1/SVT Play" },
-                    { name: "Mixedstafett", tv: "16:40-17:50, SVT1/SVT Play" }
+                    { name: "Distans, damer", tv: "16:00-18:00, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "2 december", 
+            {
+                date: "28 november",
                 races: [
-                    { name: "Distans 15 km, damer", tv: "15:20-17:20, SVT1/SVT Play" }
+                    { name: "Singelmixedstafett", tv: "13:10-13:55, SVT1/SVT Play" },
+                    { name: "Mixedstafett", tv: "15:15-16:25, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "3 december", 
+            {
+                date: "29 november",
                 races: [
-                    { name: "Distans 20 km, herrar", tv: "15:20-17:20, SVT1/SVT Play" }
-                ]
-            },
-            { 
-                date: "5 december", 
-                races: [
-                    { name: "Sprint 7,5 km, damer", tv: "15:50-17:25, SVT1/SVT Play" }
-                ]
-            },
-            { 
-                date: "6 december", 
-                races: [
-                    { name: "Sprint 10 km, herrar", tv: "16:30-17:50, SVT1/SVT Play" }
-                ]
-            },
-            { 
-                date: "7 december", 
-                races: [
-                    { name: "Jaktstart 10 km, damer", tv: "13:15-14:00, SVT1/SVT Play" },
-                    { name: "Jaktstart 12,5 km, herrar", tv: "15:15-16:00, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "13:00-14:20, SVT1/SVT Play" },
+                    { name: "Sprint, damer", tv: "16:15-17:30, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "12–14 december 2025",
+        dates: "4–6 december 2026",
         location: "Hochfilzen, Österrike",
         events: [
-            { 
-                date: "12 december", 
+            {
+                date: "4 december",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "11:15-12:55, SVT1/SVT Play" },
-                    { name: "Sprint 7,5 km, damer", tv: "14:05-15:45, SVT1/SVT Play" }
+                    { name: "Sprint, damer", tv: "11:15-12:50, SVT1/SVT Play" },
+                    { name: "Sprint, herrar", tv: "14:05-15:45, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "13 december", 
+            {
+                date: "5 december",
                 races: [
-                    { name: "Jaktstart 12,5 km, herrar", tv: "12:00-12:45, SVT1/SVT Play" },
-                    { name: "Stafett 4x6 km, damer", tv: "14:15-15:35, SVT1/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
+                    { name: "Jaktstart, herrar", tv: "14:30-15:15, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "14 december", 
+            {
+                date: "6 december",
                 races: [
-                    { name: "Stafett 4x7,5 km, herrar", tv: "12:00-13:20, SVT1/SVT Play" },
-                    { name: "Jaktstart 10 km, damer", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Stafett, damer", tv: "11:30-12:45, SVT1/SVT Play" },
+                    { name: "Stafett, herrar", tv: "14:15-15:35, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "18–21 december 2025",
-        location: "Annecy-Le Grand Bornand, Frankrike",
+        dates: "10–13 december 2026",
+        location: "Annecy-Le Grand-Bornand, Frankrike",
         events: [
-            { 
-                date: "18 december", 
+            {
+                date: "10 december",
                 races: [
-                    { name: "Sprint 7,5 km, damer", tv: "14:05-15:45, SVT1/SVT Play" }
+                    { name: "Sprint, damer", tv: "14:05-15:45, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "19 december", 
+            {
+                date: "11 december",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "14:05-15:40, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "14:05-16:40, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "20 december", 
+            {
+                date: "12 december",
                 races: [
-                    { name: "Jaktstart 10 km, damer", tv: "12:15-13:00, SVT1/SVT Play" },
-                    { name: "Jaktstart 12,5 km, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "21 december", 
+            {
+                date: "13 december",
                 races: [
-                    { name: "Masstart 12,5 km, damer", tv: "12:15-13:00, SVT1/SVT Play" },
-                    { name: "Masstart 15 km, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Masstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
+                    { name: "Masstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "8–11 januari 2026",
-        location: "Oberhof, Tyskland",
+        dates: "2–3 januari 2027",
+        location: "Pokljuka, Slovenien",
         events: [
-            { 
-                date: "8 januari", 
+            {
+                date: "2 januari",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "11:20, SVT1/SVT Play" },
-                    { name: "Sprint 7,5 km, damer", tv: "14:05, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "11:25-12:45, SVT1/SVT Play" },
+                    { name: "Sprint, damer", tv: "14:10-15:25, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "10 januari", 
+            {
+                date: "3 januari",
                 races: [
-                    { name: "Jaktstart 12,5 km, herrar", tv: "12:00, SVT/SVT Play" },
-                    { name: "Stafett 4×6 km, damer", tv: "14:25, SVT/SVT Play" }
-                ]
-            },
-            { 
-                date: "11 januari", 
-                races: [
-                    { name: "Stafett 4×7,5 km, herrar", tv: "11:00, SVT/SVT Play" },
-                    { name: "Jaktstart 10 km, damer", tv: "14:30, SVT/SVT Play" }
+                    { name: "Stafett, herrar", tv: "11:35-12:55, SVT1/SVT Play" },
+                    { name: "Stafett, damer", tv: "14:15-15:30, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "14–18 januari 2026",
+        dates: "6–10 januari 2027",
         location: "Ruhpolding, Tyskland",
         events: [
-            { 
-                date: "14 januari", 
+            {
+                date: "6 januari",
                 races: [
-                    { name: "Stafett 4×6 km, damer", tv: "14:30, SVT/SVT Play" }
+                    { name: "Stafett, damer", tv: "14:05-15:45, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "15 januari", 
+            {
+                date: "7 januari",
                 races: [
-                    { name: "Stafett 4×7,5 km, herrar", tv: "14:30, SVT/SVT Play" }
+                    { name: "Stafett, herrar", tv: "14:05-15:40, SVT1/SVT Play" },
+                    { name: "Sprint, damer", tv: "14:05-15:40, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "16 januari", 
+            {
+                date: "9 januari",
                 races: [
-                    { name: "Sprint 7,5 km, damer", tv: "14:30, SVT/SVT Play" }
+                    { name: "Sprint, herrar", tv: "14:30-15:50, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "17 januari", 
+            {
+                date: "10 januari",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "14:30, SVT/SVT Play" }
-                ]
-            },
-            { 
-                date: "18 januari", 
-                races: [
-                    { name: "Jaktstart 10 km, damer", tv: "12:30, SVT/SVT Play" },
-                    { name: "Jaktstart 12,5 km, herrar", tv: "15:00, SVT/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:00-12:45, SVT1/SVT Play" },
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "22–25 januari 2026",
-        location: "Nove Mesto, Tjeckien",
+        dates: "14–17 januari 2027",
+        location: "Antholz, Italien",
         events: [
-            { 
-                date: "22 januari", 
+            {
+                date: "14 januari",
                 races: [
-                    { name: "Distans 15 km, herrar", tv: "18:15, SVT/SVT Play" }
+                    { name: "Distans, herrar", tv: "14:05-16:10, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "23 januari", 
+            {
+                date: "15 januari",
                 races: [
-                    { name: "Distans 12,5 km, damer", tv: "18:15, SVT/SVT Play" }
+                    { name: "Distans, damer", tv: "14:05-16:00, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "24 januari", 
+            {
+                date: "16 januari",
                 races: [
-                    { name: "Singelmixedstafett", tv: "13:15, SVT/SVT Play" },
-                    { name: "Mixedstafett", tv: "15:15, SVT/SVT Play" }
+                    { name: "Singelmixedstafett", tv: "11:45-12:30, SVT1/SVT Play" },
+                    { name: "Mixedstafett", tv: "14:30-15:40, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "25 januari", 
+            {
+                date: "17 januari",
                 races: [
-                    { name: "Masstart 15 km, herrar", tv: "15:15, SVT/SVT Play" },
-                    { name: "Masstart 12,5 km, damer", tv: "18:15, SVT/SVT Play" }
+                    { name: "Masstart, herrar", tv: "12:45-13:30, SVT1/SVT Play" },
+                    { name: "Masstart, damer", tv: "15:00-15:45, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "5–8 mars 2026",
-        location: "Kontiolahti, Finland",
+        dates: "21–24 januari 2027",
+        location: "Nové Město, Tjeckien",
         events: [
-            { 
-                date: "5 mars", 
+            {
+                date: "21 januari",
                 races: [
-                    { name: "Distans 15 km, damer", tv: "17:05, SVT/SVT Play" }
+                    { name: "Sprint, damer", tv: "16:20-17:55, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "6 mars", 
+            {
+                date: "22 januari",
                 races: [
-                    { name: "Distans 20 km, herrar", tv: "17:10, SVT/SVT Play" }
+                    { name: "Sprint, herrar", tv: "16:30-17:45, SVT1/SVT Play" }
                 ]
             },
-            { 
-                date: "7 mars", 
+            {
+                date: "23 januari",
                 races: [
-                    { name: "Masstart 12,5 km, damer", tv: "13:40, SVT/SVT Play" },
-                    { name: "Stafett 4×7,5 km, herrar", tv: "15:40, SVT/SVT Play" }
+                    { name: "Masstart, damer", tv: "14:45-15:30, SVT1/SVT Play" },
+                    { name: "Stafett, herrar", tv: "17:00-18:20, SVT1/SVT2/SVT Play" }
                 ]
             },
-            { 
-                date: "8 mars", 
+            {
+                date: "24 januari",
                 races: [
-                    { name: "Stafett 4×6 km, damer", tv: "13:30, SVT/SVT Play" },
-                    { name: "Masstart 15 km, herrar", tv: "16:55, SVT/SVT Play" }
+                    { name: "Stafett, damer", tv: "14:35-15:55, SVT1/SVT Play" },
+                    { name: "Masstart, damer", tv: "14:45-15:30, SVT1/SVT Play" },
+                    { name: "Masstart, herrar", tv: "17:10-17:55, SVT1/SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "12–15 mars 2026",
-        location: "Otepää, Estland",
+        dates: "3–7 mars 2027",
+        location: "Oberhof, Tyskland",
         events: [
-            { 
-                date: "12 mars", 
+            {
+                date: "3 mars",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "15:15, SVT/SVT Play" }
+                    { name: "Sprint, herrar", tv: "15:30-16:45, SVT Play" }
                 ]
             },
-            { 
-                date: "13 mars", 
+            {
+                date: "5 mars",
                 races: [
-                    { name: "Sprint 7,5 km, damer", tv: "15:15, SVT/SVT Play" }
+                    { name: "Sprint, damer", tv: "15:30-16:45, SVT Play" }
                 ]
             },
-            { 
-                date: "14 mars", 
+            {
+                date: "6 mars",
                 races: [
-                    { name: "Jaktstart 12,5 km, herrar", tv: "13:30, SVT/SVT Play" },
-                    { name: "Jaktstart 10 km, damer", tv: "16:00, SVT/SVT Play" }
+                    { name: "Jaktstart, herrar", tv: "13:45-14:30, SVT Play" },
+                    { name: "Jaktstart, damer", tv: "16:00-16:45, SVT Play" }
                 ]
             },
-            { 
-                date: "15 mars", 
+            {
+                date: "7 mars",
                 races: [
-                    { name: "Singelmixedstafett", tv: "12:35, SVT/SVT Play" },
-                    { name: "Mixedstafett", tv: "14:40, SVT/SVT Play" }
+                    { name: "Stafett, herrar", tv: "12:45-16:05, SVT Play" },
+                    { name: "Stafett, damer", tv: "15:30-16:50, SVT Play" }
                 ]
             }
         ]
     },
     {
-        dates: "19–22 mars 2026",
-        location: "Oslo, Norge",
+        dates: "11–14 mars 2027",
+        location: "Östersund, Sverige",
         events: [
-            { 
-                date: "19 mars", 
+            {
+                date: "11 mars",
                 races: [
-                    { name: "Sprint 7,5 km, damer", tv: "16:15" }
+                    { name: "Distans, damer", tv: "16:10-17:55, SVT Play" }
                 ]
             },
-            { 
-                date: "20 mars", 
+            {
+                date: "12 mars",
                 races: [
-                    { name: "Sprint 10 km, herrar", tv: "16:15" }
+                    { name: "Distans, herrar", tv: "16:10-18:00, SVT Play" }
                 ]
             },
-            { 
-                date: "21 mars", 
+            {
+                date: "13 mars",
                 races: [
-                    { name: "Jaktstart 10 km, damer", tv: "13:45" },
-                    { name: "Jaktstart 12,5 km, herrar", tv: "16:15" }
+                    { name: "Singelmixedstafett", tv: "14:30-15:15, SVT Play" },
+                    { name: "Mixedstafett", tv: "17:10-18:20, SVT Play" }
                 ]
             },
-            { 
-                date: "22 mars", 
+            {
+                date: "14 mars",
                 races: [
-                    { name: "Masstart 12,5 km, damer", tv: "13:45" },
-                    { name: "Masstart 15 km, herrar", tv: "16:45" }
+                    { name: "Masstart, damer", tv: "14:30-15:15, SVT Play" },
+                    { name: "Masstart, herrar", tv: "17:10-17:55, SVT Play" }
+                ]
+            }
+        ]
+    },
+    {
+        dates: "18–21 mars 2027",
+        location: "Holmenkollen, Norge",
+        events: [
+            {
+                date: "18 mars",
+                races: [
+                    { name: "Sprint, herrar", tv: "16:30-17:45, SVT Play" }
+                ]
+            },
+            {
+                date: "19 mars",
+                races: [
+                    { name: "Sprint, damer", tv: "16:30-17:50, SVT Play" }
+                ]
+            },
+            {
+                date: "20 mars",
+                races: [
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT Play" },
+                    { name: "Jaktstart, damer", tv: "17:00-17:45, SVT Play" }
+                ]
+            },
+            {
+                date: "21 mars",
+                races: [
+                    { name: "Masstart, herrar", tv: "13:30-14:15, SVT Play" },
+                    { name: "Masstart, damer", tv: "16:00-16:45, SVT Play" }
                 ]
             }
         ]
@@ -381,23 +383,29 @@ const crossCountrySchedule = [
     { date: "2027-03-21", location: "Ulricehamn", time: "14.30", event: "20 km, klassisk stil, masstart, damer" }
 ];
 
-// Ski Classics 2026/2027 (Season XVIII) – starttider ej publicerade än
+// Ski Classics 2026/2027 (Season XVIII) – starttider från skiclassics.com, TBD där de inte är publicerade
 const skiClassicsSchedule = [
     { date: "2026-12-11", location: "Österrike", time: "TBD", event: "Bad Gastein Prologue, 1 km" },
     { date: "2026-12-13", location: "Österrike", time: "TBD", event: "Sportgastein Criterium, 30 km" },
     { date: "2026-12-19", location: "Österrike", time: "TBD", event: "Bad Gastein – individuell, 7 km" },
-    { date: "2026-12-20", location: "Österrike", time: "TBD", event: "Bad Gastein Criterium, 36 km" },
+    { date: "2026-12-20", location: "Österrike", time: "10:50", event: "Bad Gastein Criterium, 36 km (herrar)" },
+    { date: "2026-12-20", location: "Österrike", time: "11:10", event: "Bad Gastein Criterium, 36 km (damer)" },
     { date: "2027-01-16", location: "Schweiz", time: "TBD", event: "Engadin La Diagonela, 55 km" },
     { date: "2027-01-17", location: "Schweiz", time: "TBD", event: "Zuoz–St. Moritz Sprint, 30 km" },
-    { date: "2027-01-31", location: "Italien", time: "TBD", event: "Marcialonga, 70 km" },
-    { date: "2027-02-12", location: "Tjeckien", time: "TBD", event: "Bedřichov Heat Sprint, 1,5 km" },
-    { date: "2027-02-14", location: "Tjeckien", time: "TBD", event: "Jizerská50, 50 km" },
-    { date: "2027-02-27", location: "Sverige", time: "TBD", event: "Oxberg–Mora Sprint, 30 km (damer)" },
-    { date: "2027-02-28", location: "Sverige", time: "TBD", event: "Oxberg–Mora Sprint, 30 km (herrar)" },
-    { date: "2027-03-07", location: "Sverige", time: "TBD", event: "Vasaloppet, 90 km" },
+    { date: "2027-01-31", location: "Italien", time: "08:00", event: "Marcialonga, 70 km (herrar)" },
+    { date: "2027-01-31", location: "Italien", time: "08:05", event: "Marcialonga, 70 km (damer)" },
+    { date: "2027-02-12", location: "Tjeckien", time: "16:00", event: "Bedřichov Heat Sprint, 1,5 km (herrar)" },
+    { date: "2027-02-12", location: "Tjeckien", time: "16:30", event: "Bedřichov Heat Sprint, 1,5 km (damer)" },
+    { date: "2027-02-14", location: "Tjeckien", time: "08:00", event: "Jizerská50, 50 km (damer)" },
+    { date: "2027-02-14", location: "Tjeckien", time: "08:30", event: "Jizerská50, 50 km (herrar)" },
+    { date: "2027-02-27", location: "Sverige", time: "09:00", event: "Oxberg–Mora Sprint (Tjejvasan), 30 km (damer)" },
+    { date: "2027-02-28", location: "Sverige", time: "08:30", event: "Oxberg–Mora Sprint, 30 km (herrar)" },
+    { date: "2027-03-07", location: "Sverige", time: "08:00", event: "Vasaloppet, 90 km (damer och herrar)" },
     { date: "2027-03-20", location: "Norge", time: "TBD", event: "Birkebeinerrennet, 53 km" },
-    { date: "2027-04-03", location: "Norge", time: "TBD", event: "Reistadløpet, 35 km" },
-    { date: "2027-04-04", location: "Norge", time: "TBD", event: "Grand Finale Summit 2 Senja, 60 km" }
+    { date: "2027-04-03", location: "Norge", time: "10:00", event: "Reistadløpet, 35 km (damer)" },
+    { date: "2027-04-03", location: "Norge", time: "11:00", event: "Reistadløpet, 35 km (herrar)" },
+    { date: "2027-04-04", location: "Norge", time: "09:00", event: "Grand Finale Summit 2 Senja, 60 km (herrar)" },
+    { date: "2027-04-04", location: "Norge", time: "09:05", event: "Grand Finale Summit 2 Senja, 60 km (damer)" }
 ];
 
 // IFK Kristianstad 2026/2027
@@ -425,6 +433,36 @@ const handballLeagueSchedule = [
     { date: "2027-03-02", time: "19:00", home: "Amo HK", away: "IFK Kristianstad" },
     { date: "2027-03-05", time: "19:00", home: "IFK Kristianstad", away: "HK Malmö" },
     { date: "2027-03-17", time: "19:00", home: "Hammarby IF HF", away: "IFK Kristianstad" }
+];
+
+// HF Karlskrona 2026/2027 (källa: hfk.se)
+const karlskronaSchedule = [
+    { date: "2026-09-23", time: "19:00", home: "HF Karlskrona", away: "Alingsås HK", arena: "Brinova Arena" },
+    { date: "2026-09-26", time: "15:00", home: "IFK Skövde HK", away: "HF Karlskrona", arena: "Arena Skövde" },
+    { date: "2026-10-02", time: "19:00", home: "HF Karlskrona", away: "Amo HK", arena: "Brinova Arena" },
+    { date: "2026-10-09", time: "19:00", home: "HK Malmö", away: "HF Karlskrona", arena: "Baltiska Hallen" },
+    { date: "2026-10-16", time: "20:15", home: "HF Karlskrona", away: "Lugi HF", arena: "Brinova Arena" },
+    { date: "2026-10-22", time: "18:30", home: "Skånela IF", away: "HF Karlskrona", arena: "Vikingahallen" },
+    { date: "2026-10-25", time: "16:00", home: "HF Karlskrona", away: "IFK Kristianstad", arena: "Brinova Arena" },
+    { date: "2026-10-31", time: "18:30", home: "HF Karlskrona", away: "Hammarby IF HF", arena: "Brinova Arena" },
+    { date: "2026-11-11", time: "19:00", home: "IK Sävehof", away: "HF Karlskrona", arena: "Partille Arena" },
+    { date: "2026-11-14", time: "14:00", home: "HF Karlskrona", away: "Ystads IF HF", arena: "Brinova Arena" },
+    { date: "2026-11-20", time: "19:00", home: "OV Helsingborg HK", away: "HF Karlskrona", arena: "Idrottens Hus Helsingborg" },
+    { date: "2026-11-25", time: "19:00", home: "HF Karlskrona", away: "Önnereds HK", arena: "Brinova Arena" },
+    { date: "2026-12-07", time: "19:00", home: "Ystads IF HF", away: "HF Karlskrona", arena: "Ystad Arena" },
+    { date: "2026-12-11", time: "19:00", home: "IF Hallby HK", away: "HF Karlskrona", arena: "Jönköpings Idrottshus" },
+    { date: "2026-12-16", time: "19:00", home: "Hammarby IF HF", away: "HF Karlskrona", arena: "Eriksdalshallen" },
+    { date: "2026-12-20", time: "16:00", home: "HF Karlskrona", away: "IK Sävehof", arena: "Brinova Arena" },
+    { date: "2026-12-26", time: "17:00", home: "Amo HK", away: "HF Karlskrona", arena: "Craft Arena, Kosta" },
+    { date: "2026-12-30", time: "19:00", home: "HF Karlskrona", away: "OV Helsingborg HK", arena: "Brinova Arena" },
+    { date: "2027-02-03", time: "19:00", home: "HF Karlskrona", away: "HK Malmö", arena: "Brinova Arena" },
+    { date: "2027-02-06", time: "16:00", home: "IFK Kristianstad", away: "HF Karlskrona", arena: "Kristianstad Arena" },
+    { date: "2027-02-12", time: "19:00", home: "HF Karlskrona", away: "Skånela IF", arena: "Brinova Arena" },
+    { date: "2027-02-19", time: "19:00", home: "Önnereds HK", away: "HF Karlskrona", arena: "ÖHK-Hallen" },
+    { date: "2027-02-24", time: "19:00", home: "HF Karlskrona", away: "IF Hallby HK", arena: "Brinova Arena" },
+    { date: "2027-03-02", time: "19:00", home: "Alingsås HK", away: "HF Karlskrona", arena: "Estrad Alingsås" },
+    { date: "2027-03-06", time: "16:00", home: "HF Karlskrona", away: "IFK Skövde HK", arena: "Brinova Arena" },
+    { date: "2027-03-17", time: "19:00", home: "Lugi HF", away: "HF Karlskrona", arena: "Sparbanken Skåne Arena" }
 ];
 
 // Malmö FF – Allsvenskan 2026
@@ -1050,6 +1088,23 @@ function getAllEvents() {
         }
     });
     
+    // Add HF Karlskrona matches (skip games against IFK Kristianstad, already added above)
+    karlskronaSchedule.forEach(game => {
+        if (game.home === 'IFK Kristianstad' || game.away === 'IFK Kristianstad') return;
+        const date = parseDate(game.date);
+        if (date) {
+            events.push({
+                date: date,
+                dateString: formatDateSwedish(date),
+                sport: 'Handboll',
+                team: 'HF Karlskrona',
+                description: `${game.home} – ${game.away}`,
+                location: game.arena,
+                time: game.time
+            });
+        }
+    });
+    
     // Add Allsvenskan matches (Malmö FF)
     allsvenskanSchedule.forEach(match => {
         const date = parseDate(match.date);
@@ -1324,7 +1379,7 @@ function displayBiathlonSchedule(schedule) {
 }
 
 // Function to create Handball League table
-function createHandballLeagueTable(schedule) {
+function createHandballLeagueTable(schedule, caption = 'IFK Kristianstad – Handbollsligan 2026/27') {
     const table = document.createElement('table');
     table.className = 'schedule-table';
     
@@ -1344,7 +1399,7 @@ function createHandballLeagueTable(schedule) {
     const showRound = schedule.some(game => game.round);
     
     let html = `
-        <caption>IFK Kristianstad – Handbollsligan 2026/27</caption>
+        <caption>${caption}</caption>
         <thead>
             <tr>
                 ${showRound ? '<th>Omgång</th>' : ''}
@@ -1393,6 +1448,13 @@ function createHandballLeagueTable(schedule) {
 function displayHandballLeagueSchedule(schedule) {
     scheduleContainer.innerHTML = '';
     const table = createHandballLeagueTable(schedule);
+    scheduleContainer.appendChild(table);
+}
+
+// Function to display HF Karlskrona schedule
+function displayKarlskronaSchedule(schedule) {
+    scheduleContainer.innerHTML = '';
+    const table = createHandballLeagueTable(schedule, 'HF Karlskrona – Handbollsligan 2026/27');
     scheduleContainer.appendChild(table);
 }
 
@@ -1978,6 +2040,8 @@ document.querySelectorAll('.team-btn').forEach(btn => {
                 displaySkiClassicsSchedule(skiClassicsSchedule);
             } else if (sport === 'handball-league') {
                 displayHandballLeagueSchedule(handballLeagueSchedule);
+            } else if (sport === 'karlskrona') {
+                displayKarlskronaSchedule(karlskronaSchedule);
             } else if (sport === 'f1') {
                 displayF1Schedule(f1Schedule);
             } else if (sport === 'allsvenskan') {
