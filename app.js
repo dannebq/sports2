@@ -426,6 +426,36 @@ const handballLeagueSchedule = [
     { date: "2027-03-17", time: "19:00", home: "Hammarby IF HF", away: "IFK Kristianstad" }
 ];
 
+// HF Karlskrona 2026/2027 (källa: hfk.se)
+const karlskronaSchedule = [
+    { date: "2026-09-23", time: "19:00", home: "HF Karlskrona", away: "Alingsås HK", arena: "Brinova Arena" },
+    { date: "2026-09-26", time: "15:00", home: "IFK Skövde HK", away: "HF Karlskrona", arena: "Arena Skövde" },
+    { date: "2026-10-02", time: "19:00", home: "HF Karlskrona", away: "Amo HK", arena: "Brinova Arena" },
+    { date: "2026-10-09", time: "19:00", home: "HK Malmö", away: "HF Karlskrona", arena: "Baltiska Hallen" },
+    { date: "2026-10-16", time: "20:15", home: "HF Karlskrona", away: "Lugi HF", arena: "Brinova Arena" },
+    { date: "2026-10-22", time: "18:30", home: "Skånela IF", away: "HF Karlskrona", arena: "Vikingahallen" },
+    { date: "2026-10-25", time: "16:00", home: "HF Karlskrona", away: "IFK Kristianstad", arena: "Brinova Arena" },
+    { date: "2026-10-31", time: "18:30", home: "HF Karlskrona", away: "Hammarby IF HF", arena: "Brinova Arena" },
+    { date: "2026-11-11", time: "19:00", home: "IK Sävehof", away: "HF Karlskrona", arena: "Partille Arena" },
+    { date: "2026-11-14", time: "14:00", home: "HF Karlskrona", away: "Ystads IF HF", arena: "Brinova Arena" },
+    { date: "2026-11-20", time: "19:00", home: "OV Helsingborg HK", away: "HF Karlskrona", arena: "Idrottens Hus Helsingborg" },
+    { date: "2026-11-25", time: "19:00", home: "HF Karlskrona", away: "Önnereds HK", arena: "Brinova Arena" },
+    { date: "2026-12-07", time: "19:00", home: "Ystads IF HF", away: "HF Karlskrona", arena: "Ystad Arena" },
+    { date: "2026-12-11", time: "19:00", home: "IF Hallby HK", away: "HF Karlskrona", arena: "Jönköpings Idrottshus" },
+    { date: "2026-12-16", time: "19:00", home: "Hammarby IF HF", away: "HF Karlskrona", arena: "Eriksdalshallen" },
+    { date: "2026-12-20", time: "16:00", home: "HF Karlskrona", away: "IK Sävehof", arena: "Brinova Arena" },
+    { date: "2026-12-26", time: "17:00", home: "Amo HK", away: "HF Karlskrona", arena: "Craft Arena, Kosta" },
+    { date: "2026-12-30", time: "19:00", home: "HF Karlskrona", away: "OV Helsingborg HK", arena: "Brinova Arena" },
+    { date: "2027-02-03", time: "19:00", home: "HF Karlskrona", away: "HK Malmö", arena: "Brinova Arena" },
+    { date: "2027-02-06", time: "16:00", home: "IFK Kristianstad", away: "HF Karlskrona", arena: "Kristianstad Arena" },
+    { date: "2027-02-12", time: "19:00", home: "HF Karlskrona", away: "Skånela IF", arena: "Brinova Arena" },
+    { date: "2027-02-19", time: "19:00", home: "Önnereds HK", away: "HF Karlskrona", arena: "ÖHK-Hallen" },
+    { date: "2027-02-24", time: "19:00", home: "HF Karlskrona", away: "IF Hallby HK", arena: "Brinova Arena" },
+    { date: "2027-03-02", time: "19:00", home: "Alingsås HK", away: "HF Karlskrona", arena: "Estrad Alingsås" },
+    { date: "2027-03-06", time: "16:00", home: "HF Karlskrona", away: "IFK Skövde HK", arena: "Brinova Arena" },
+    { date: "2027-03-17", time: "19:00", home: "Lugi HF", away: "HF Karlskrona", arena: "Sparbanken Skåne Arena" }
+];
+
 // Malmö FF – Allsvenskan 2026
 const allsvenskanSchedule = [
     { date: "2026-10-12", time: "19:00", home: "Malmö FF", away: "Kalmar FF" },
@@ -1049,6 +1079,23 @@ function getAllEvents() {
         }
     });
     
+    // Add HF Karlskrona matches (skip games against IFK Kristianstad, already added above)
+    karlskronaSchedule.forEach(game => {
+        if (game.home === 'IFK Kristianstad' || game.away === 'IFK Kristianstad') return;
+        const date = parseDate(game.date);
+        if (date) {
+            events.push({
+                date: date,
+                dateString: formatDateSwedish(date),
+                sport: 'Handboll',
+                team: 'HF Karlskrona',
+                description: `${game.home} – ${game.away}`,
+                location: game.arena,
+                time: game.time
+            });
+        }
+    });
+    
     // Add Allsvenskan matches (Malmö FF)
     allsvenskanSchedule.forEach(match => {
         const date = parseDate(match.date);
@@ -1323,7 +1370,7 @@ function displayBiathlonSchedule(schedule) {
 }
 
 // Function to create Handball League table
-function createHandballLeagueTable(schedule) {
+function createHandballLeagueTable(schedule, caption = 'IFK Kristianstad – Handbollsligan 2026/27') {
     const table = document.createElement('table');
     table.className = 'schedule-table';
     
@@ -1343,7 +1390,7 @@ function createHandballLeagueTable(schedule) {
     const showRound = schedule.some(game => game.round);
     
     let html = `
-        <caption>IFK Kristianstad – Handbollsligan 2026/27</caption>
+        <caption>${caption}</caption>
         <thead>
             <tr>
                 ${showRound ? '<th>Omgång</th>' : ''}
@@ -1392,6 +1439,13 @@ function createHandballLeagueTable(schedule) {
 function displayHandballLeagueSchedule(schedule) {
     scheduleContainer.innerHTML = '';
     const table = createHandballLeagueTable(schedule);
+    scheduleContainer.appendChild(table);
+}
+
+// Function to display HF Karlskrona schedule
+function displayKarlskronaSchedule(schedule) {
+    scheduleContainer.innerHTML = '';
+    const table = createHandballLeagueTable(schedule, 'HF Karlskrona – Handbollsligan 2026/27');
     scheduleContainer.appendChild(table);
 }
 
@@ -1977,6 +2031,8 @@ document.querySelectorAll('.team-btn').forEach(btn => {
                 displaySkiClassicsSchedule(skiClassicsSchedule);
             } else if (sport === 'handball-league') {
                 displayHandballLeagueSchedule(handballLeagueSchedule);
+            } else if (sport === 'karlskrona') {
+                displayKarlskronaSchedule(karlskronaSchedule);
             } else if (sport === 'f1') {
                 displayF1Schedule(f1Schedule);
             } else if (sport === 'allsvenskan') {
