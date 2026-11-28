@@ -7,27 +7,27 @@ const biathlonSchedule = [
             {
                 date: "26 november",
                 races: [
-                    { name: "Distans, herrar", tv: "16:00-18:00, SVT1/SVT Play" }
+                    { name: "Distans, herrar", tv: "16:00-18:00" }
                 ]
             },
             {
                 date: "27 november",
                 races: [
-                    { name: "Distans, damer", tv: "16:00-18:00, SVT1/SVT Play" }
+                    { name: "Distans, damer", tv: "16:00-18:00" }
                 ]
             },
             {
                 date: "28 november",
                 races: [
-                    { name: "Singelmixedstafett", tv: "13:10-13:55, SVT1/SVT Play" },
-                    { name: "Mixedstafett", tv: "15:15-16:25, SVT1/SVT Play" }
+                    { name: "Singelmixedstafett", tv: "13:10-13:55" },
+                    { name: "Mixedstafett", tv: "15:15-16:25" }
                 ]
             },
             {
                 date: "29 november",
                 races: [
-                    { name: "Sprint, herrar", tv: "13:00-14:20, SVT1/SVT Play" },
-                    { name: "Sprint, damer", tv: "16:15-17:30, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "13:00-14:20" },
+                    { name: "Sprint, damer", tv: "16:15-17:30" }
                 ]
             }
         ]
@@ -39,22 +39,22 @@ const biathlonSchedule = [
             {
                 date: "4 december",
                 races: [
-                    { name: "Sprint, damer", tv: "11:15-12:50, SVT1/SVT Play" },
-                    { name: "Sprint, herrar", tv: "14:05-15:45, SVT1/SVT Play" }
+                    { name: "Sprint, damer", tv: "11:15-12:50" },
+                    { name: "Sprint, herrar", tv: "14:05-15:45" }
                 ]
             },
             {
                 date: "5 december",
                 races: [
-                    { name: "Jaktstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
-                    { name: "Jaktstart, herrar", tv: "14:30-15:15, SVT1/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:15-13:00" },
+                    { name: "Jaktstart, herrar", tv: "14:30-15:15" }
                 ]
             },
             {
                 date: "6 december",
                 races: [
-                    { name: "Stafett, damer", tv: "11:30-12:45, SVT1/SVT Play" },
-                    { name: "Stafett, herrar", tv: "14:15-15:35, SVT1/SVT Play" }
+                    { name: "Stafett, damer", tv: "11:30-12:45" },
+                    { name: "Stafett, herrar", tv: "14:15-15:35" }
                 ]
             }
         ]
@@ -66,27 +66,27 @@ const biathlonSchedule = [
             {
                 date: "10 december",
                 races: [
-                    { name: "Sprint, damer", tv: "14:05-15:45, SVT1/SVT Play" }
+                    { name: "Sprint, damer", tv: "14:05-15:45" }
                 ]
             },
             {
                 date: "11 december",
                 races: [
-                    { name: "Sprint, herrar", tv: "14:05-16:40, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "14:05-16:40" }
                 ]
             },
             {
                 date: "12 december",
                 races: [
-                    { name: "Jaktstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
-                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:15-13:00" },
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30" }
                 ]
             },
             {
                 date: "13 december",
                 races: [
-                    { name: "Masstart, damer", tv: "12:15-13:00, SVT1/SVT Play" },
-                    { name: "Masstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Masstart, damer", tv: "12:15-13:00" },
+                    { name: "Masstart, herrar", tv: "14:45-15:30" }
                 ]
             }
         ]
@@ -98,15 +98,15 @@ const biathlonSchedule = [
             {
                 date: "2 januari",
                 races: [
-                    { name: "Sprint, herrar", tv: "11:25-12:45, SVT1/SVT Play" },
-                    { name: "Sprint, damer", tv: "14:10-15:25, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "11:25-12:45" },
+                    { name: "Sprint, damer", tv: "14:10-15:25" }
                 ]
             },
             {
                 date: "3 januari",
                 races: [
-                    { name: "Stafett, herrar", tv: "11:35-12:55, SVT1/SVT Play" },
-                    { name: "Stafett, damer", tv: "14:15-15:30, SVT1/SVT Play" }
+                    { name: "Stafett, herrar", tv: "11:35-12:55" },
+                    { name: "Stafett, damer", tv: "14:15-15:30" }
                 ]
             }
         ]
@@ -118,27 +118,27 @@ const biathlonSchedule = [
             {
                 date: "6 januari",
                 races: [
-                    { name: "Stafett, damer", tv: "14:05-15:45, SVT1/SVT Play" }
+                    { name: "Stafett, damer", tv: "14:05-15:45" }
                 ]
             },
             {
                 date: "7 januari",
                 races: [
-                    { name: "Stafett, herrar", tv: "14:05-15:40, SVT1/SVT Play" },
-                    { name: "Sprint, damer", tv: "14:05-15:40, SVT1/SVT Play" }
+                    { name: "Stafett, herrar", tv: "14:05-15:40" },
+                    { name: "Sprint, damer", tv: "14:05-15:40" }
                 ]
             },
             {
                 date: "9 januari",
                 races: [
-                    { name: "Sprint, herrar", tv: "14:30-15:50, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "14:30-15:50" }
                 ]
             },
             {
                 date: "10 januari",
                 races: [
-                    { name: "Jaktstart, damer", tv: "12:00-12:45, SVT1/SVT Play" },
-                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT1/SVT Play" }
+                    { name: "Jaktstart, damer", tv: "12:00-12:45" },
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30" }
                 ]
             }
         ]
@@ -150,27 +150,27 @@ const biathlonSchedule = [
             {
                 date: "14 januari",
                 races: [
-                    { name: "Distans, herrar", tv: "14:05-16:10, SVT1/SVT Play" }
+                    { name: "Distans, herrar", tv: "14:05-16:10" }
                 ]
             },
             {
                 date: "15 januari",
                 races: [
-                    { name: "Distans, damer", tv: "14:05-16:00, SVT1/SVT Play" }
+                    { name: "Distans, damer", tv: "14:05-16:00" }
                 ]
             },
             {
                 date: "16 januari",
                 races: [
-                    { name: "Singelmixedstafett", tv: "11:45-12:30, SVT1/SVT Play" },
-                    { name: "Mixedstafett", tv: "14:30-15:40, SVT1/SVT Play" }
+                    { name: "Singelmixedstafett", tv: "11:45-12:30" },
+                    { name: "Mixedstafett", tv: "14:30-15:40" }
                 ]
             },
             {
                 date: "17 januari",
                 races: [
-                    { name: "Masstart, herrar", tv: "12:45-13:30, SVT1/SVT Play" },
-                    { name: "Masstart, damer", tv: "15:00-15:45, SVT1/SVT Play" }
+                    { name: "Masstart, herrar", tv: "12:45-13:30" },
+                    { name: "Masstart, damer", tv: "15:00-15:45" }
                 ]
             }
         ]
@@ -182,28 +182,28 @@ const biathlonSchedule = [
             {
                 date: "21 januari",
                 races: [
-                    { name: "Sprint, damer", tv: "16:20-17:55, SVT1/SVT Play" }
+                    { name: "Sprint, damer", tv: "16:20-17:55" }
                 ]
             },
             {
                 date: "22 januari",
                 races: [
-                    { name: "Sprint, herrar", tv: "16:30-17:45, SVT1/SVT Play" }
+                    { name: "Sprint, herrar", tv: "16:30-17:45" }
                 ]
             },
             {
                 date: "23 januari",
                 races: [
-                    { name: "Masstart, damer", tv: "14:45-15:30, SVT1/SVT Play" },
-                    { name: "Stafett, herrar", tv: "17:00-18:20, SVT1/SVT2/SVT Play" }
+                    { name: "Masstart, damer", tv: "14:45-15:30" },
+                    { name: "Stafett, herrar", tv: "17:00-18:20" }
                 ]
             },
             {
                 date: "24 januari",
                 races: [
-                    { name: "Stafett, damer", tv: "14:35-15:55, SVT1/SVT Play" },
-                    { name: "Masstart, damer", tv: "14:45-15:30, SVT1/SVT Play" },
-                    { name: "Masstart, herrar", tv: "17:10-17:55, SVT1/SVT Play" }
+                    { name: "Stafett, damer", tv: "14:35-15:55" },
+                    { name: "Masstart, damer", tv: "14:45-15:30" },
+                    { name: "Masstart, herrar", tv: "17:10-17:55" }
                 ]
             }
         ]
@@ -215,27 +215,27 @@ const biathlonSchedule = [
             {
                 date: "3 mars",
                 races: [
-                    { name: "Sprint, herrar", tv: "15:30-16:45, SVT Play" }
+                    { name: "Sprint, herrar", tv: "15:30-16:45" }
                 ]
             },
             {
                 date: "5 mars",
                 races: [
-                    { name: "Sprint, damer", tv: "15:30-16:45, SVT Play" }
+                    { name: "Sprint, damer", tv: "15:30-16:45" }
                 ]
             },
             {
                 date: "6 mars",
                 races: [
-                    { name: "Jaktstart, herrar", tv: "13:45-14:30, SVT Play" },
-                    { name: "Jaktstart, damer", tv: "16:00-16:45, SVT Play" }
+                    { name: "Jaktstart, herrar", tv: "13:45-14:30" },
+                    { name: "Jaktstart, damer", tv: "16:00-16:45" }
                 ]
             },
             {
                 date: "7 mars",
                 races: [
-                    { name: "Stafett, herrar", tv: "12:45-16:05, SVT Play" },
-                    { name: "Stafett, damer", tv: "15:30-16:50, SVT Play" }
+                    { name: "Stafett, herrar", tv: "12:45-16:05" },
+                    { name: "Stafett, damer", tv: "15:30-16:50" }
                 ]
             }
         ]
@@ -247,27 +247,27 @@ const biathlonSchedule = [
             {
                 date: "11 mars",
                 races: [
-                    { name: "Distans, damer", tv: "16:10-17:55, SVT Play" }
+                    { name: "Distans, damer", tv: "16:10-17:55" }
                 ]
             },
             {
                 date: "12 mars",
                 races: [
-                    { name: "Distans, herrar", tv: "16:10-18:00, SVT Play" }
+                    { name: "Distans, herrar", tv: "16:10-18:00" }
                 ]
             },
             {
                 date: "13 mars",
                 races: [
-                    { name: "Singelmixedstafett", tv: "14:30-15:15, SVT Play" },
-                    { name: "Mixedstafett", tv: "17:10-18:20, SVT Play" }
+                    { name: "Singelmixedstafett", tv: "14:30-15:15" },
+                    { name: "Mixedstafett", tv: "17:10-18:20" }
                 ]
             },
             {
                 date: "14 mars",
                 races: [
-                    { name: "Masstart, damer", tv: "14:30-15:15, SVT Play" },
-                    { name: "Masstart, herrar", tv: "17:10-17:55, SVT Play" }
+                    { name: "Masstart, damer", tv: "14:30-15:15" },
+                    { name: "Masstart, herrar", tv: "17:10-17:55" }
                 ]
             }
         ]
@@ -279,27 +279,27 @@ const biathlonSchedule = [
             {
                 date: "18 mars",
                 races: [
-                    { name: "Sprint, herrar", tv: "16:30-17:45, SVT Play" }
+                    { name: "Sprint, herrar", tv: "16:30-17:45" }
                 ]
             },
             {
                 date: "19 mars",
                 races: [
-                    { name: "Sprint, damer", tv: "16:30-17:50, SVT Play" }
+                    { name: "Sprint, damer", tv: "16:30-17:50" }
                 ]
             },
             {
                 date: "20 mars",
                 races: [
-                    { name: "Jaktstart, herrar", tv: "14:45-15:30, SVT Play" },
-                    { name: "Jaktstart, damer", tv: "17:00-17:45, SVT Play" }
+                    { name: "Jaktstart, herrar", tv: "14:45-15:30" },
+                    { name: "Jaktstart, damer", tv: "17:00-17:45" }
                 ]
             },
             {
                 date: "21 mars",
                 races: [
-                    { name: "Masstart, herrar", tv: "13:30-14:15, SVT Play" },
-                    { name: "Masstart, damer", tv: "16:00-16:45, SVT Play" }
+                    { name: "Masstart, herrar", tv: "13:30-14:15" },
+                    { name: "Masstart, damer", tv: "16:00-16:45" }
                 ]
             }
         ]
@@ -418,7 +418,7 @@ const handballLeagueSchedule = [
     { date: "2026-11-15", time: "16:00", home: "IFK Skövde HK", away: "IFK Kristianstad" },
     { date: "2026-11-19", time: "19:00", home: "IFK Kristianstad", away: "Lugi HF" },
     { date: "2026-11-24", time: "19:00", home: "IFK Kristianstad", away: "Alingsås HK" },
-    { date: "2026-11-29", time: "16:15", home: "HK Malmö", away: "IFK Kristianstad" },
+    { date: "2026-11-29", time: "17:30", home: "HK Malmö", away: "IFK Kristianstad" },
     { date: "2026-12-01", time: "19:00", home: "IFK Kristianstad", away: "IFK Skövde HK" },
     { date: "2026-12-04", time: "19:00", home: "IFK Kristianstad", away: "OV Helsingborg HK" },
     { date: "2026-12-13", time: "17:00", home: "Alingsås HK", away: "IFK Kristianstad" },
@@ -1318,9 +1318,9 @@ function createBiathlonTables(schedule) {
         let html = `
             <thead>
                 <tr>
-                    <th>Date</th>
-                    <th>Event</th>
-                    <th>SVT Broadcast</th>
+                    <th>Datum</th>
+                    <th>Gren</th>
+                    <th>Tid</th>
                 </tr>
             </thead>
             <tbody>
