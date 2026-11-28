@@ -382,23 +382,29 @@ const crossCountrySchedule = [
     { date: "2026-03-22", location: "Lake Placid", time: "19:30", event: "20 km (f) masstart, damer" }
 ];
 
-// Ski Classics 2026/2027 (Season XVIII) – starttider ej publicerade än
+// Ski Classics 2026/2027 (Season XVIII) – starttider från skiclassics.com, TBD där de inte är publicerade
 const skiClassicsSchedule = [
     { date: "2026-12-11", location: "Österrike", time: "TBD", event: "Bad Gastein Prologue, 1 km" },
     { date: "2026-12-13", location: "Österrike", time: "TBD", event: "Sportgastein Criterium, 30 km" },
     { date: "2026-12-19", location: "Österrike", time: "TBD", event: "Bad Gastein – individuell, 7 km" },
-    { date: "2026-12-20", location: "Österrike", time: "TBD", event: "Bad Gastein Criterium, 36 km" },
+    { date: "2026-12-20", location: "Österrike", time: "10:50", event: "Bad Gastein Criterium, 36 km (herrar)" },
+    { date: "2026-12-20", location: "Österrike", time: "11:10", event: "Bad Gastein Criterium, 36 km (damer)" },
     { date: "2027-01-16", location: "Schweiz", time: "TBD", event: "Engadin La Diagonela, 55 km" },
     { date: "2027-01-17", location: "Schweiz", time: "TBD", event: "Zuoz–St. Moritz Sprint, 30 km" },
-    { date: "2027-01-31", location: "Italien", time: "TBD", event: "Marcialonga, 70 km" },
-    { date: "2027-02-12", location: "Tjeckien", time: "TBD", event: "Bedřichov Heat Sprint, 1,5 km" },
-    { date: "2027-02-14", location: "Tjeckien", time: "TBD", event: "Jizerská50, 50 km" },
-    { date: "2027-02-27", location: "Sverige", time: "TBD", event: "Oxberg–Mora Sprint, 30 km (damer)" },
-    { date: "2027-02-28", location: "Sverige", time: "TBD", event: "Oxberg–Mora Sprint, 30 km (herrar)" },
-    { date: "2027-03-07", location: "Sverige", time: "TBD", event: "Vasaloppet, 90 km" },
+    { date: "2027-01-31", location: "Italien", time: "08:00", event: "Marcialonga, 70 km (herrar)" },
+    { date: "2027-01-31", location: "Italien", time: "08:05", event: "Marcialonga, 70 km (damer)" },
+    { date: "2027-02-12", location: "Tjeckien", time: "16:00", event: "Bedřichov Heat Sprint, 1,5 km (herrar)" },
+    { date: "2027-02-12", location: "Tjeckien", time: "16:30", event: "Bedřichov Heat Sprint, 1,5 km (damer)" },
+    { date: "2027-02-14", location: "Tjeckien", time: "08:00", event: "Jizerská50, 50 km (damer)" },
+    { date: "2027-02-14", location: "Tjeckien", time: "08:30", event: "Jizerská50, 50 km (herrar)" },
+    { date: "2027-02-27", location: "Sverige", time: "09:00", event: "Oxberg–Mora Sprint (Tjejvasan), 30 km (damer)" },
+    { date: "2027-02-28", location: "Sverige", time: "08:30", event: "Oxberg–Mora Sprint, 30 km (herrar)" },
+    { date: "2027-03-07", location: "Sverige", time: "08:00", event: "Vasaloppet, 90 km (damer och herrar)" },
     { date: "2027-03-20", location: "Norge", time: "TBD", event: "Birkebeinerrennet, 53 km" },
-    { date: "2027-04-03", location: "Norge", time: "TBD", event: "Reistadløpet, 35 km" },
-    { date: "2027-04-04", location: "Norge", time: "TBD", event: "Grand Finale Summit 2 Senja, 60 km" }
+    { date: "2027-04-03", location: "Norge", time: "10:00", event: "Reistadløpet, 35 km (damer)" },
+    { date: "2027-04-03", location: "Norge", time: "11:00", event: "Reistadløpet, 35 km (herrar)" },
+    { date: "2027-04-04", location: "Norge", time: "09:00", event: "Grand Finale Summit 2 Senja, 60 km (herrar)" },
+    { date: "2027-04-04", location: "Norge", time: "09:05", event: "Grand Finale Summit 2 Senja, 60 km (damer)" }
 ];
 
 // IFK Kristianstad 2026/2027
