@@ -1786,9 +1786,12 @@ function createOverviewTable(events, title) {
     titleElement.style.fontSize = '24px';
     titleElement.style.fontWeight = 'bold';
     
-    // If it's today's events and there are events, add the date to the title
-    if (title === 'Dagens händelser' && events.length > 0) {
-        titleElement.textContent = `${title} (${events[0].dateString})`;
+    // Today's section: "Idag! Tis 1 dec"
+    if (title === 'Dagens händelser') {
+        const today = new Date();
+        const dayNames = ['Sön', 'Mån', 'Tis', 'Ons', 'Tors', 'Fre', 'Lör'];
+        const monthNames = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
+        titleElement.textContent = `Idag! ${dayNames[today.getDay()]} ${today.getDate()} ${monthNames[today.getMonth()]}`;
     } else {
         titleElement.textContent = title;
     }
