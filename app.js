@@ -465,6 +465,18 @@ const karlskronaSchedule = [
     { date: "2027-03-17", time: "19:00", home: "Lugi HF", away: "HF Karlskrona", arena: "Sparbanken Skåne Arena" }
 ];
 
+// Damernas handbolls-EM 2026 – Sveriges matcher (källa: SVT)
+const handballEmSchedule = [
+    { round: "Gruppspel", date: "2026-12-04", time: "18:00", home: "Sverige", away: "Tyskland" },
+    { round: "Gruppspel", date: "2026-12-06", time: "15:30", home: "Sverige", away: "Slovakien" },
+    { round: "Gruppspel", date: "2026-12-08", time: "20:30", home: "Serbien", away: "Sverige" },
+    { round: "Huvudrunda", date: "2026-12-10", time: "TBD", home: "Sverige", away: "TBD (matcher 10–16 dec)", ev: true },
+    { round: "Placering 5–6", date: "2026-12-18", time: "15:00", home: "Sverige", away: "TBD", ev: true },
+    { round: "Semifinal", date: "2026-12-18", time: "17:45 / 20:30", home: "Sverige", away: "TBD", ev: true },
+    { round: "Bronsmatch", date: "2026-12-20", time: "15:10", home: "Sverige", away: "TBD", ev: true },
+    { round: "Final", date: "2026-12-20", time: "18:00", home: "Sverige", away: "TBD", ev: true }
+];
+
 // Malmö FF – Allsvenskan 2026
 const allsvenskanSchedule = [
     { date: "2026-10-12", time: "19:00", home: "Malmö FF", away: "Kalmar FF" },
@@ -1105,6 +1117,23 @@ function getAllEvents() {
         }
     });
     
+    // Add women's handball EM matches (Sweden; skip possible playoff games)
+    handballEmSchedule.forEach(game => {
+        if (game.ev) return;
+        const date = parseDate(game.date);
+        if (date) {
+            events.push({
+                date: date,
+                dateString: formatDateSwedish(date),
+                sport: 'Handbolls-EM',
+                team: 'Sverige',
+                description: `${game.home} – ${game.away}`,
+                location: 'Bratislava',
+                time: game.time
+            });
+        }
+    });
+    
     // Add Allsvenskan matches (Malmö FF)
     allsvenskanSchedule.forEach(match => {
         const date = parseDate(match.date);
@@ -1448,6 +1477,13 @@ function createHandballLeagueTable(schedule, caption = 'IFK Kristianstad – Han
 function displayHandballLeagueSchedule(schedule) {
     scheduleContainer.innerHTML = '';
     const table = createHandballLeagueTable(schedule);
+    scheduleContainer.appendChild(table);
+}
+
+// Function to display women's handball EM schedule
+function displayHandballEmSchedule(schedule) {
+    scheduleContainer.innerHTML = '';
+    const table = createHandballLeagueTable(schedule, 'Handbolls-EM damer 2026 – Sveriges matcher');
     scheduleContainer.appendChild(table);
 }
 
@@ -2040,6 +2076,8 @@ document.querySelectorAll('.team-btn').forEach(btn => {
                 displaySkiClassicsSchedule(skiClassicsSchedule);
             } else if (sport === 'handball-league') {
                 displayHandballLeagueSchedule(handballLeagueSchedule);
+            } else if (sport === 'handball-em') {
+                displayHandballEmSchedule(handballEmSchedule);
             } else if (sport === 'karlskrona') {
                 displayKarlskronaSchedule(karlskronaSchedule);
             } else if (sport === 'f1') {
