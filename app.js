@@ -383,15 +383,19 @@ const crossCountrySchedule = [
     { date: "2027-03-21", location: "Ulricehamn", time: "14.30", event: "20 km, klassisk stil, masstart, damer" }
 ];
 
-// Ski Classics 2026/2027 (Season XVIII) – starttider från skiclassics.com, TBD där de inte är publicerade
+// Ski Classics 2026/2027 (Season XVIII) – starttider från skiclassics.com
 const skiClassicsSchedule = [
-    { date: "2026-12-11", location: "Österrike", time: "TBD", event: "Bad Gastein Prologue, 1 km" },
-    { date: "2026-12-13", location: "Österrike", time: "TBD", event: "Sportgastein Criterium, 30 km" },
-    { date: "2026-12-19", location: "Österrike", time: "TBD", event: "Bad Gastein – individuell, 7 km" },
-    { date: "2026-12-20", location: "Österrike", time: "10:50", event: "Bad Gastein Criterium, 36 km (herrar)" },
-    { date: "2026-12-20", location: "Österrike", time: "11:10", event: "Bad Gastein Criterium, 36 km (damer)" },
-    { date: "2027-01-16", location: "Schweiz", time: "TBD", event: "Engadin La Diagonela, 55 km" },
-    { date: "2027-01-17", location: "Schweiz", time: "TBD", event: "Zuoz–St. Moritz Sprint, 30 km" },
+    { date: "2026-12-11", location: "Österrike", time: "16:10", event: "Bad Gastein Prologue, 1 km (damer)" },
+    { date: "2026-12-11", location: "Österrike", time: "16:45", event: "Bad Gastein Prologue, 1 km (herrar)" },
+    { date: "2026-12-13", location: "Österrike", time: "09:00", event: "Bad Gastein Criterium, 28 km (herrar)" },
+    { date: "2026-12-13", location: "Österrike", time: "10:30", event: "Bad Gastein Criterium, 28 km (damer)" },
+    { date: "2026-12-19", location: "Österrike", time: "10:00", event: "Bad Gastein – individuell, 7 km (damer och herrar)" },
+    { date: "2026-12-20", location: "Österrike", time: "10:10", event: "Sportgastein Criterium, 30 km (damer)" },
+    { date: "2026-12-20", location: "Österrike", time: "11:45", event: "Sportgastein Criterium, 30 km (herrar)" },
+    { date: "2027-01-16", location: "Schweiz", time: "09:55", event: "Engadin La Diagonela, 55 km (herrar)" },
+    { date: "2027-01-16", location: "Schweiz", time: "10:00", event: "Engadin La Diagonela, 55 km (damer)" },
+    { date: "2027-01-17", location: "Schweiz", time: "09:45", event: "Zuoz–St. Moritz Sprint, 30 km (herrar)" },
+    { date: "2027-01-17", location: "Schweiz", time: "10:00", event: "Zuoz–St. Moritz Sprint, 30 km (damer)" },
     { date: "2027-01-31", location: "Italien", time: "08:00", event: "Marcialonga, 70 km (herrar)" },
     { date: "2027-01-31", location: "Italien", time: "08:05", event: "Marcialonga, 70 km (damer)" },
     { date: "2027-02-12", location: "Tjeckien", time: "16:00", event: "Bedřichov Heat Sprint, 1,5 km (herrar)" },
@@ -401,7 +405,8 @@ const skiClassicsSchedule = [
     { date: "2027-02-27", location: "Sverige", time: "09:00", event: "Oxberg–Mora Sprint (Tjejvasan), 30 km (damer)" },
     { date: "2027-02-28", location: "Sverige", time: "08:30", event: "Oxberg–Mora Sprint, 30 km (herrar)" },
     { date: "2027-03-07", location: "Sverige", time: "08:00", event: "Vasaloppet, 90 km (damer och herrar)" },
-    { date: "2027-03-20", location: "Norge", time: "TBD", event: "Birkebeinerrennet, 53 km" },
+    { date: "2027-03-20", location: "Norge", time: "07:45", event: "Birkebeinerrennet, 53 km (herrar)" },
+    { date: "2027-03-20", location: "Norge", time: "08:00", event: "Birkebeinerrennet, 53 km (damer)" },
     { date: "2027-04-03", location: "Norge", time: "10:00", event: "Reistadløpet, 35 km (damer)" },
     { date: "2027-04-03", location: "Norge", time: "11:00", event: "Reistadløpet, 35 km (herrar)" },
     { date: "2027-04-04", location: "Norge", time: "09:00", event: "Grand Finale Summit 2 Senja, 60 km (herrar)" },
