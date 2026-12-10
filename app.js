@@ -470,10 +470,13 @@ const handballEmSchedule = [
     { round: "Gruppspel", date: "2026-12-04", time: "18:00", home: "Sverige", away: "Tyskland" },
     { round: "Gruppspel", date: "2026-12-06", time: "15:30", home: "Sverige", away: "Slovakien" },
     { round: "Gruppspel", date: "2026-12-08", time: "20:30", home: "Serbien", away: "Sverige" },
-    { round: "Huvudrunda", date: "2026-12-10", time: "TBD", home: "Sverige", away: "TBD (matcher 10–16 dec)", ev: true },
+    { round: "Huvudrunda", date: "2026-12-11", time: "15:30", home: "Kroatien", away: "Sverige" },
+    { round: "Huvudrunda", date: "2026-12-13", time: "20:30", home: "Nederländerna", away: "Sverige" },
+    { round: "Huvudrunda", date: "2026-12-15", time: "18:00", home: "Frankrike", away: "Sverige" },
+    { round: "Huvudrunda", date: "2026-12-16", time: "20:30", home: "Polen", away: "Sverige" },
     { round: "Placering 5–6", date: "2026-12-18", time: "15:00", home: "Sverige", away: "TBD", ev: true },
     { round: "Semifinal", date: "2026-12-18", time: "17:45 / 20:30", home: "Sverige", away: "TBD", ev: true },
-    { round: "Bronsmatch", date: "2026-12-20", time: "15:10", home: "Sverige", away: "TBD", ev: true },
+    { round: "Bronsmatch", date: "2026-12-20", time: "15:15", home: "Sverige", away: "TBD", ev: true },
     { round: "Final", date: "2026-12-20", time: "18:00", home: "Sverige", away: "TBD", ev: true }
 ];
 
