@@ -2043,7 +2043,9 @@ function displayOverview() {
     
     specialSection.appendChild(mysteryButton);
     */
-    container.appendChild(specialSection);
+    if (specialSection.children.length > 0) {
+        container.appendChild(specialSection);
+    }
     
     // Today's events section
     const todaySection = document.createElement('div');
