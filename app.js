@@ -1784,6 +1784,38 @@ function displaySkiClassicsSchedule(schedule) {
     scheduleContainer.appendChild(table);
 }
 
+// December only: cozy Christmas banner behind the "Idag!" title
+function decorateChristmasTitle(titleElement, text) {
+    titleElement.classList.add('jul-header');
+
+    const lights = document.createElement('div');
+    lights.className = 'jul-lights';
+    lights.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 14; i++) {
+        lights.appendChild(document.createElement('span'));
+    }
+
+    const snow = document.createElement('div');
+    snow.className = 'jul-snow';
+    snow.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 10; i++) {
+        const flake = document.createElement('span');
+        flake.textContent = '❄';
+        snow.appendChild(flake);
+    }
+
+    const label = document.createElement('span');
+    label.className = 'jul-text';
+    label.textContent = text;
+
+    const tree = document.createElement('span');
+    tree.className = 'jul-tree';
+    tree.setAttribute('aria-hidden', 'true');
+    tree.textContent = '🎄';
+
+    titleElement.append(snow, lights, label, tree);
+}
+
 // Function to create overview table
 function createOverviewTable(events, title) {
     const container = document.createElement('div');
@@ -1799,7 +1831,12 @@ function createOverviewTable(events, title) {
         const today = new Date();
         const dayNames = ['Sön', 'Mån', 'Tis', 'Ons', 'Tors', 'Fre', 'Lör'];
         const monthNames = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
-        titleElement.textContent = `Idag! ${dayNames[today.getDay()]} ${today.getDate()} ${monthNames[today.getMonth()]}`;
+        const todayText = `Idag! ${dayNames[today.getDay()]} ${today.getDate()} ${monthNames[today.getMonth()]}`;
+        if (today.getMonth() === 11) {
+            decorateChristmasTitle(titleElement, todayText);
+        } else {
+            titleElement.textContent = todayText;
+        }
     } else {
         titleElement.textContent = title;
     }
