@@ -201,39 +201,91 @@ body {
     }
 }
 
-/* ---------- December: cozy Christmas "Idag!" banner ---------- */
-.jul-header {
+
+/* ---------- Seasonal "Idag!" banner (jul / nyår / vinter) ---------- */
+.season-header {
     position: relative;
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    padding: 26px 18px 16px;
+    padding: 20px 18px;
     border-radius: 14px;
     color: #fff6e0;
+}
+
+.season-text,
+.season-icon {
+    position: relative;
+    z-index: 2;
+}
+
+.season-text {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 12px rgba(255, 210, 140, 0.35);
+}
+
+.season-icon {
+    font-size: 30px;
+    line-height: 1;
+}
+
+/* Falling particles (snow, sparkles) */
+.season-particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.season-particles span {
+    position: absolute;
+    top: -14px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 11px;
+    animation: season-fall 7s linear infinite;
+}
+
+.season-particles span:nth-child(1)  { left: 6%;  animation-delay: 0s;   font-size: 9px; }
+.season-particles span:nth-child(2)  { left: 16%; animation-delay: 2.5s; }
+.season-particles span:nth-child(3)  { left: 27%; animation-delay: 5s;   font-size: 13px; }
+.season-particles span:nth-child(4)  { left: 38%; animation-delay: 1.2s; font-size: 8px; }
+.season-particles span:nth-child(5)  { left: 49%; animation-delay: 3.8s; }
+.season-particles span:nth-child(6)  { left: 58%; animation-delay: 6.1s; font-size: 10px; }
+.season-particles span:nth-child(7)  { left: 67%; animation-delay: 0.7s; font-size: 12px; }
+.season-particles span:nth-child(8)  { left: 76%; animation-delay: 4.4s; font-size: 9px; }
+.season-particles span:nth-child(9)  { left: 86%; animation-delay: 2s; }
+.season-particles span:nth-child(10) { left: 94%; animation-delay: 5.6s; font-size: 8px; }
+.season-particles span:nth-child(11) { left: 21%; animation-delay: 3.2s; font-size: 10px; }
+.season-particles span:nth-child(12) { left: 72%; animation-delay: 6.6s; font-size: 11px; }
+.season-particles span:nth-child(13) { left: 44%; animation-delay: 0.3s; font-size: 9px; }
+.season-particles span:nth-child(14) { left: 11%; animation-delay: 4.9s; font-size: 12px; }
+.season-particles span:nth-child(15) { left: 82%; animation-delay: 1.7s; font-size: 10px; }
+.season-particles span:nth-child(16) { left: 33%; animation-delay: 5.3s; font-size: 8px; }
+
+@keyframes season-fall {
+    0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+    10%  { opacity: 1; }
+    50%  { transform: translate(6px, 45px) rotate(90deg); }
+    90%  { opacity: 0.9; }
+    100% { transform: translate(-4px, 95px) rotate(180deg); opacity: 0; }
+}
+
+/* --- Jul: red/green with fairy lights --- */
+.season-jul {
+    padding-top: 26px;
+    padding-bottom: 16px;
     background:
         radial-gradient(circle at 85% 120%, rgba(255, 200, 120, 0.35), transparent 55%),
         linear-gradient(135deg, #8c1d18 0%, #6e1512 45%, #1e4a2c 100%);
     box-shadow: 0 6px 18px rgba(110, 21, 18, 0.25), inset 0 0 0 1px rgba(255, 230, 180, 0.15);
 }
 
-.jul-text {
-    position: relative;
-    z-index: 2;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 12px rgba(255, 210, 140, 0.35);
-}
-
-.jul-tree {
-    position: relative;
-    z-index: 2;
-    font-size: 30px;
-    line-height: 1;
+.season-jul .season-icon {
     filter: drop-shadow(0 0 6px rgba(255, 220, 140, 0.6));
 }
 
-/* String of fairy lights along the top edge */
-.jul-lights {
+.season-lights {
     position: absolute;
     top: 0;
     left: 0;
@@ -245,7 +297,7 @@ body {
     z-index: 1;
 }
 
-.jul-lights::before {
+.season-lights::before {
     content: '';
     position: absolute;
     top: -14px;
@@ -256,7 +308,7 @@ body {
     border-radius: 0 0 50% 50% / 0 0 100% 100%;
 }
 
-.jul-lights span {
+.season-lights span {
     position: relative;
     margin-top: 5px;
     width: 7px;
@@ -264,58 +316,108 @@ body {
     border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
     background: #ffd34d;
     box-shadow: 0 0 8px 2px rgba(255, 211, 77, 0.8);
-    animation: jul-twinkle 2.4s ease-in-out infinite;
+    animation: season-twinkle 2.4s ease-in-out infinite;
 }
 
-.jul-lights span:nth-child(4n+2) { background: #ff5a4f; box-shadow: 0 0 8px 2px rgba(255, 90, 79, 0.8); animation-delay: 0.6s; }
-.jul-lights span:nth-child(4n+3) { background: #5be37d; box-shadow: 0 0 8px 2px rgba(91, 227, 125, 0.8); animation-delay: 1.2s; }
-.jul-lights span:nth-child(4n+4) { background: #6fb6ff; box-shadow: 0 0 8px 2px rgba(111, 182, 255, 0.8); animation-delay: 1.8s; }
-.jul-lights span:nth-child(odd) { margin-top: 7px; }
+.season-lights span:nth-child(4n+2) { background: #ff5a4f; box-shadow: 0 0 8px 2px rgba(255, 90, 79, 0.8); animation-delay: 0.6s; }
+.season-lights span:nth-child(4n+3) { background: #5be37d; box-shadow: 0 0 8px 2px rgba(91, 227, 125, 0.8); animation-delay: 1.2s; }
+.season-lights span:nth-child(4n+4) { background: #6fb6ff; box-shadow: 0 0 8px 2px rgba(111, 182, 255, 0.8); animation-delay: 1.8s; }
+.season-lights span:nth-child(odd) { margin-top: 7px; }
 
-@keyframes jul-twinkle {
+@keyframes season-twinkle {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.35; box-shadow: none; }
 }
 
-/* Gently falling snow */
-.jul-snow {
+/* --- Nyår: midnight sky, gold sparkles and fireworks --- */
+.season-nyar {
+    background:
+        radial-gradient(circle at 15% 0%, rgba(120, 90, 200, 0.45), transparent 50%),
+        radial-gradient(circle at 90% 110%, rgba(255, 200, 90, 0.3), transparent 55%),
+        linear-gradient(135deg, #0d1330 0%, #1b1f4a 55%, #2a1846 100%);
+    box-shadow: 0 6px 18px rgba(20, 20, 60, 0.35), inset 0 0 0 1px rgba(255, 215, 120, 0.25);
+}
+
+.season-nyar .season-text {
+    color: #ffe9a8;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 0 14px rgba(255, 205, 90, 0.55);
+}
+
+.season-nyar .season-icon {
+    filter: drop-shadow(0 0 6px rgba(255, 215, 120, 0.7));
+}
+
+.season-nyar .season-particles span {
+    color: #ffd76a;
+    text-shadow: 0 0 6px rgba(255, 215, 106, 0.9);
+    animation-duration: 6s;
+}
+
+.season-nyar .season-particles span:nth-child(3n) { color: #f7f3ff; }
+
+.season-fireworks {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    z-index: 0;
+    z-index: 1;
 }
 
-.jul-snow span {
+.season-fireworks span {
     position: absolute;
-    top: -14px;
-    color: rgba(255, 255, 255, 0.75);
-    font-size: 11px;
-    animation: jul-fall 7s linear infinite;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    color: #ffd76a;
+    background: currentColor;
+    box-shadow:
+        22px 0 0 0 currentColor, 17.8px 12.9px 0 0 currentColor, 6.8px 20.9px 0 0 currentColor,
+        -6.8px 20.9px 0 0 currentColor, -17.8px 12.9px 0 0 currentColor, -22px 0 0 0 currentColor,
+        -17.8px -12.9px 0 0 currentColor, -6.8px -20.9px 0 0 currentColor, 6.8px -20.9px 0 0 currentColor,
+        17.8px -12.9px 0 0 currentColor;
+    opacity: 0;
+    animation: season-burst 3.6s ease-out infinite;
 }
 
-.jul-snow span:nth-child(1)  { left: 6%;  animation-delay: 0s;   font-size: 9px; }
-.jul-snow span:nth-child(2)  { left: 16%; animation-delay: 2.5s; }
-.jul-snow span:nth-child(3)  { left: 27%; animation-delay: 5s;   font-size: 13px; }
-.jul-snow span:nth-child(4)  { left: 38%; animation-delay: 1.2s; font-size: 8px; }
-.jul-snow span:nth-child(5)  { left: 49%; animation-delay: 3.8s; }
-.jul-snow span:nth-child(6)  { left: 58%; animation-delay: 6.1s; font-size: 10px; }
-.jul-snow span:nth-child(7)  { left: 67%; animation-delay: 0.7s; font-size: 12px; }
-.jul-snow span:nth-child(8)  { left: 76%; animation-delay: 4.4s; font-size: 9px; }
-.jul-snow span:nth-child(9)  { left: 86%; animation-delay: 2s; }
-.jul-snow span:nth-child(10) { left: 94%; animation-delay: 5.6s; font-size: 8px; }
+.season-fireworks span:nth-child(1) { left: 55%; top: 30%; }
+.season-fireworks span:nth-child(2) { left: 72%; top: 62%; color: #ff7ab8; animation-delay: 1.2s; }
+.season-fireworks span:nth-child(3) { left: 38%; top: 22%; color: #8fd3ff; animation-delay: 2.4s; }
 
-@keyframes jul-fall {
-    0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
-    10%  { opacity: 1; }
-    50%  { transform: translate(6px, 45px) rotate(90deg); }
-    90%  { opacity: 0.9; }
-    100% { transform: translate(-4px, 95px) rotate(180deg); opacity: 0; }
+@keyframes season-burst {
+    0%   { transform: scale(0.1); opacity: 0; }
+    8%   { opacity: 1; }
+    40%  { transform: scale(1); opacity: 0.9; }
+    60%  { transform: scale(1.1) translateY(3px); opacity: 0; }
+    100% { transform: scale(1.1) translateY(3px); opacity: 0; }
+}
+
+/* --- Vinter: icy blue with steady snowfall --- */
+.season-vinter {
+    background:
+        radial-gradient(circle at 85% -10%, rgba(255, 255, 255, 0.55), transparent 50%),
+        linear-gradient(135deg, #5d8fb8 0%, #3d6c94 50%, #27496b 100%);
+    box-shadow: 0 6px 18px rgba(39, 73, 107, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.season-vinter .season-text {
+    color: #f4faff;
+    text-shadow: 0 1px 2px rgba(10, 30, 50, 0.45), 0 0 12px rgba(200, 230, 255, 0.5);
+}
+
+.season-vinter .season-icon {
+    filter: drop-shadow(0 0 6px rgba(220, 240, 255, 0.7));
+}
+
+.season-vinter .season-particles span {
+    color: rgba(255, 255, 255, 0.85);
+    animation-duration: 8s;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .jul-lights span,
-    .jul-snow span {
+    .season-lights span,
+    .season-particles span,
+    .season-fireworks span {
         animation: none;
     }
-    .jul-snow span { top: 30%; }
+    .season-particles span { top: 30%; }
+    .season-fireworks span { opacity: 0.8; }
 }
