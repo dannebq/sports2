@@ -1784,36 +1784,55 @@ function displaySkiClassicsSchedule(schedule) {
     scheduleContainer.appendChild(table);
 }
 
-// December only: cozy Christmas banner behind the "Idag!" title
-function decorateChristmasTitle(titleElement, text) {
-    titleElement.classList.add('jul-header');
+// Seasonal banner behind the "Idag!" title
+//   jul:   1–27 december
+//   nyar:  28 december – 1 januari
+//   vinter: 2 januari – sista februari
+function getSeasonalTheme(date) {
+    const month = date.getMonth();
+    const day = date.getDate();
+    if (month === 11) return day >= 28 ? 'nyar' : 'jul';
+    if (month === 0 && day === 1) return 'nyar';
+    if (month === 0 || month === 1) return 'vinter';
+    return null;
+}
 
-    const lights = document.createElement('div');
-    lights.className = 'jul-lights';
-    lights.setAttribute('aria-hidden', 'true');
-    for (let i = 0; i < 14; i++) {
-        lights.appendChild(document.createElement('span'));
-    }
+const seasonalThemes = {
+    jul:    { lights: 14, particles: 10, glyph: '❄', icon: '🎄' },
+    nyar:   { fireworks: 3, particles: 12, glyph: '✦', icon: '🥂' },
+    vinter: { particles: 16, glyph: '❄', icon: '⛄' }
+};
 
-    const snow = document.createElement('div');
-    snow.className = 'jul-snow';
-    snow.setAttribute('aria-hidden', 'true');
-    for (let i = 0; i < 10; i++) {
-        const flake = document.createElement('span');
-        flake.textContent = '❄';
-        snow.appendChild(flake);
-    }
+function decorateSeasonalTitle(titleElement, text, themeName) {
+    const theme = seasonalThemes[themeName];
+    titleElement.classList.add('season-header', `season-${themeName}`);
+
+    const addLayer = (className, count, glyph) => {
+        const layer = document.createElement('div');
+        layer.className = className;
+        layer.setAttribute('aria-hidden', 'true');
+        for (let i = 0; i < count; i++) {
+            const span = document.createElement('span');
+            if (glyph) span.textContent = glyph;
+            layer.appendChild(span);
+        }
+        titleElement.appendChild(layer);
+    };
+
+    if (theme.particles) addLayer('season-particles', theme.particles, theme.glyph);
+    if (theme.fireworks) addLayer('season-fireworks', theme.fireworks);
+    if (theme.lights) addLayer('season-lights', theme.lights);
 
     const label = document.createElement('span');
-    label.className = 'jul-text';
+    label.className = 'season-text';
     label.textContent = text;
 
-    const tree = document.createElement('span');
-    tree.className = 'jul-tree';
-    tree.setAttribute('aria-hidden', 'true');
-    tree.textContent = '🎄';
+    const icon = document.createElement('span');
+    icon.className = 'season-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = theme.icon;
 
-    titleElement.append(snow, lights, label, tree);
+    titleElement.append(label, icon);
 }
 
 // Function to create overview table
@@ -1832,8 +1851,9 @@ function createOverviewTable(events, title) {
         const dayNames = ['Sön', 'Mån', 'Tis', 'Ons', 'Tors', 'Fre', 'Lör'];
         const monthNames = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
         const todayText = `Idag! ${dayNames[today.getDay()]} ${today.getDate()} ${monthNames[today.getMonth()]}`;
-        if (today.getMonth() === 11) {
-            decorateChristmasTitle(titleElement, todayText);
+        const seasonalTheme = getSeasonalTheme(today);
+        if (seasonalTheme) {
+            decorateSeasonalTitle(titleElement, todayText, seasonalTheme);
         } else {
             titleElement.textContent = todayText;
         }
